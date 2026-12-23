@@ -242,7 +242,7 @@ Its simplicity enables our customers to create their first designs. Its flexibil
 
   :::ff-card-testimonial
   ---
-  img: /librelane/images/testimonials/LOGO SPHERICAL-01_cropped.png
+  img: /librelane/images/testimonials/logo_spherical.png
   headline: SPHERICAL
   linkTo: https://spherical-systems.com/
   ---
