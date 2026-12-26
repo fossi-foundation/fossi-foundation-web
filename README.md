@@ -13,7 +13,7 @@ edit any Markdown file in the `content` directory and open a pull request --
 you'll get a preview build of the full website as part of the pull request.
 
 You can add new Markdown files within the existing directories in `content`
-which will show up as sub-page without further configuration.
+which will show up as a sub-page without further configuration.
 
 In addition to plain Markdown, you can make use of pre-defined components from
 the style guide using the
