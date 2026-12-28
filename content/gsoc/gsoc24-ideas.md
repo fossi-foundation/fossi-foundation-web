@@ -281,7 +281,7 @@ Each new device should follow the design specifications for device layout from t
 
 *Language/Tools:* Tcl/Tk, Magic
 
-*Mentors:* [Tim Edwards](tim@opencircuitdesign.com)
+*Mentors:* [Tim Edwards](mailto:tim@opencircuitdesign.com)
 
 
 ### Make a Simple Hardware Language with CIRCT
@@ -370,7 +370,7 @@ Time permitting (e.g., 350 hour internship instead of 175 hour), the internship 
 
 *Tools:* Magic, FasterCap, Octave
 
-*Mentors:* [Tim Edwards](tim@opencircuitdesign.com)
+*Mentors:* [Tim Edwards](mailto:tim@opencircuitdesign.com)
 
 ### Scaling Essent's SystemVerilog Simulation with metro-MPI
 

@@ -186,7 +186,7 @@ The remaining TL-Verilog code development is minimal and can be provided by the 
 
 This project will no only produce many-core hardware accelerator PaaS's; it will also serve as a proof-point for TL-Verilog, WARP-V, 1st CLaaS, and the flow library and will help to mature them. It will help to introduce better design methodology and new compute models to the open-source silicon community and the industry.
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](steve.hoover@redwoodeda.com))
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com))
 
 *Skill level:* Intermediate, Advanced
 
@@ -201,7 +201,7 @@ If you are excited about FPGA acceleration, but prefer web development, you can 
 
 *Languages/Tools:* JavaScript, HTML5, Angular/React, Node.js, database
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](steve.hoover@redwoodeda.com))
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com))
 
 
 ### Integration of WARP-V with RISC-V SoC
@@ -214,7 +214,7 @@ The corresponding RISC-V SoC tools would be used to simulate, debug, and charact
 
 *Languages/Tools:* Verilog, TL-Verilog, a RISC-V SoC platform
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](steve.hoover@redwoodeda.com)), (maybe) Jonathan Balkind, (maybe) Guillem Cabo
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), (maybe) Jonathan Balkind, (maybe) Guillem Cabo
 
 
 ### TL-Verilog Timing Reports
