@@ -168,7 +168,7 @@ Visualization is written in (very straight-forward) JavaScript that has access t
 
 *Language/Tools:* JavaScript, Verilog/SystemVerilog/TL-Verilog
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), *Alternate Mentor* (for gamified circuit education) [Gayatri Mehta](https://www.linkedin.com/in/gayatri-mehta-64aa7411/) ([email](gayatri.mehta@unt.edu)) (or other alternates depending on the specific project)
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), *Alternate Mentor* (for gamified circuit education) [Gayatri Mehta](https://www.linkedin.com/in/gayatri-mehta-64aa7411/) ([email](mailto:gayatri.mehta@unt.edu)) (or other alternates depending on the specific project)
 
 ### LiteX SMP SoC for OpenRISC
 
@@ -493,7 +493,7 @@ This will enable academic exploration of the combined flexibility benefits of Op
 
 *Languages/Tools:* Verilog, TL-Verilog, Makerchip, GNU Make
 
-*Co-mentors:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), [Jonathan Balkind](https://www.linkedin.com/in/jbalkind/) ([email](mailtojbalkind@ucsb.edu))
+*Co-mentors:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), [Jonathan Balkind](https://www.linkedin.com/in/jbalkind/) ([email](mailto:jbalkind@ucsb.edu))
 
 *Discussion:* [WARP-V LibreCores Gitter Room](https://gitter.im/librecores/warp-v), [TL-Verilog Users Slack Workspace](https://join.slack.com/t/tl-verilog-users/shared_invite/zt-4fatipnr-dmDgkbzrCe0ZRLOOVm89gA), [OpenPiton LibreCores Gitter Room](https://gitter.im/librecores/openpiton)
 

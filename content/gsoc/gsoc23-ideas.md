@@ -172,7 +172,7 @@ Visualization is written in (very straight-forward) JavaScript that has access t
 
 *Language/Tools:* JavaScript, Verilog/SystemVerilog/TL-Verilog
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), *Alternate Mentor* (for gamified circuit education) [Gayatri Mehta](https://www.linkedin.com/in/gayatri-mehta-64aa7411/) ([email](gayatri.mehta@unt.edu)) (or other alternates depending on the specific project)
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com)), *Alternate Mentor* (for gamified circuit education) [Gayatri Mehta](https://www.linkedin.com/in/gayatri-mehta-64aa7411/) ([email](mailto:gayatri.mehta@unt.edu)) (or other alternates depending on the specific project)
 
 ### LiteX SMP SoC for OpenRISC
 
@@ -411,7 +411,7 @@ Each new device should follow the design specifications for device layout from t
 
 *Language/Tools:* Tcl/Tk, Magic
 
-*Mentors:* [Tim Edwards](tim@opencircuitdesign.com)
+*Mentors:* [Tim Edwards](mailto:tim@opencircuitdesign.com)
 
 
 ### Parameterized device layouts for GF180MCU
@@ -433,7 +433,7 @@ Time permitting (e.g., 350 hour internship instead of 175 hour), the internship 
 
 *Language/Tools:* Tcl/Tk, Magic, (extended internship: C/C++)
 
-*Mentors:* [Tim Edwards](tim@opencircuitdesign.com)
+*Mentors:* [Tim Edwards](mailto:tim@opencircuitdesign.com)
 
 
 ### Capiche system development
@@ -457,7 +457,7 @@ Time permitting (e.g., 350 hour internship instead of 175 hour), the internship 
 
 *Tools:* Magic, FasterCap, Octave
 
-*Mentors:* [Tim Edwards](tim@opencircuitdesign.com)
+*Mentors:* [Tim Edwards](mailto:tim@opencircuitdesign.com)
 
 
 ### RISC-V TensorCore for Edge AI

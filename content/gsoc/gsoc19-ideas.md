@@ -173,7 +173,7 @@ No matter which task you choose, you get unique insights into hardware (you can 
 
 This project supports hardware acceleration of web applications by providing a communication channel between JavaScript, running in a web browser, and FPGA hardware, running on Amazon F1 FPGA instances or other FPGA hardware. [The project](https://github.com/alessandrocomodi/fpga-webserver) is off to a good start with a proof-of-concept implementation and a demo application hosted at [fractalvalley.net](http://fractalvalley.net).
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](steve.hoover@redwoodeda.com))
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com))
 
 Within this effort there are several possible summer project:
 
@@ -224,7 +224,7 @@ As a participant in GSoC 2018, Akos Hadnagy formally verified all standard confi
 
 GSoC is your chance to be a part of this exciting effort which has received so much attention in so little time.
 
-*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](steve.hoover@redwoodeda.com))
+*Mentor:* [Steve Hoover](https://www.linkedin.com/in/steve-hoover-a44b607/) ([email](mailto:steve.hoover@redwoodeda.com))
 
 Within this effort, several areas of focus are possible:
 
